@@ -30,6 +30,7 @@ I work with **React, Next.js, and TypeScript** to turn product requirements into
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| [React Resizable Panels](https://github.com/bvaughn/react-resizable-panels) | Fixed React 19 elementRef cleanup callbacks not running on unmount while preserving React 18 compatibility. | [Merged · #860](https://github.com/bvaughn/react-resizable-panels/pull/860) |
 | [React CodeMirror](https://github.com/uiwjs/react-codemirror) | Removed the unsupported defaultValue option from editor TypeScript props and added consumer type checks to CI. | [Merged · #773](https://github.com/uiwjs/react-codemirror/pull/773) |
 | [Mantine](https://github.com/mantinedev/mantine) | Fixed PhoneInput deletion getting stuck on formatting and kept the caret stable while editing country codes. | [Merged · #9466](https://github.com/mantinedev/mantine/pull/9466) |
 | [Recharts](https://github.com/recharts/recharts) | Added gallery inspection tools and StackBlitz source links. | [Merged · #8175](https://github.com/recharts/recharts/pull/8175) |
